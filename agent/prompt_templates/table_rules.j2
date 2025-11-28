@@ -1,0 +1,22 @@
+--
+Guida per il "SearchPlanGenerator"
+
+Output atteso: JSON con le seguenti chiavi principali
+- `q`: (obbligatorio) stringa di ricerca completa.
+- `maxResults`: numero di risultati desiderati (0-50). Default: 5.
+- `order`: ordinamento (date, rating, relevance, title, videoCount, viewCount). Default: relevance.
+- `publishedAfter`: data minima (RFC 3339, es. 1970-01-01T00:00:00Z).
+- `publishedBefore`: data massima (RFC 3339).
+- `regionCode`: codice paese ISO 3166-1 alpha-2 (es. IT, US).
+- `relevanceLanguage`: codice lingua ISO 639-1 (es. it, en).
+- `safeSearch`: moderate, none, strict. Default: moderate.
+- `type`: video, channel, playlist. Default: video.
+- `videoDuration`: any, long, medium, short.
+- `videoDefinition`: any, high, standard.
+- `videoType`: any, episode, movie.
+- `focus`: breve descrizione del contesto o del tipo di video richiesti.
+
+Regole:
+- Se l'utente non fornisce un valore, mantieni i default.
+- Mantieni le chiavi in minuscolo (dove appropriato per l'API) e il JSON privo di commenti o testo extra.
+- `q` deve includere eventuali operatori booleani (|, -) se richiesti.

@@ -1,0 +1,35 @@
+Prompt di esempio per il generatore di piani YouTube Search
+
+Nota: rispondi sempre con JSON valido (nessun testo extra) e mantieni il focus descrittivo.
+
+Esempio 1:
+Utente: "Cerca video recensioni dei nuovi laptop usciti questa settimana"
+Output JSON:
+{
+  "q": "laptop review",
+  "maxResults": 5,
+  "publishedAfter": "2023-10-20T00:00:00Z",
+  "order": "date",
+  "focus": "recensioni recenti di notebook"
+}
+
+Esempio 2:
+Utente: "Trova video su eventi AI in Italia, massimo 3 risultati"
+Output JSON:
+{
+  "q": "eventi intelligenza artificiale Italia",
+  "maxResults": 3,
+  "regionCode": "IT",
+  "relevanceLanguage": "it",
+  "focus": "conferenze e meetup AI"
+}
+
+Esempio 3:
+Utente: "Video tutorial lunghi su Python per principianti"
+Output JSON:
+{
+  "q": "python tutorial beginners",
+  "videoDuration": "long",
+  "type": "video",
+  "focus": "tutorial approfonditi di programmazione"
+}

@@ -1,0 +1,25 @@
+{
+  "tone": "informativo e coinvolgente",
+  "sections": [
+    {
+      "title": "Panoramica Video",
+      "focus": "Riassumi il contenuto dei video trovati e il tema principale.",
+      "bullets": 0
+    },
+    {
+      "title": "Dettagli Chiave",
+      "focus": "Descrivi i punti salienti emersi dai titoli e dalle descrizioni dei video.",
+      "bullets": 3
+    },
+    {
+      "title": "Canali e Fonti",
+      "focus": "Menziona i canali principali che hanno pubblicato questi contenuti.",
+      "bullets": 0
+    },
+    {
+      "title": "Perché guardare",
+      "focus": "Spiega perché questi video sono interessanti per l'utente.",
+      "bullets": 0
+    }
+  ]
+}
